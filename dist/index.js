@@ -8,9 +8,9 @@ import propertyRouter from "./routes/property.js";
 dotenv.config();
 const app = express();
 const port = process.env.PORT || 5000;
-// Connect to MongoDB
+// Connect to MongoDB**
 await connectDB();
-// CORS configuration
+// CORS configuration,,
 app.use(cors({
     origin: "http://localhost:3000",
     credentials: true,
