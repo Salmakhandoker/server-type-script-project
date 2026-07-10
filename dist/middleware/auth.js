@@ -16,4 +16,4 @@ export async function authenticationMiddleware(req, res, next) {
         console.error("Auth middleware error:", error);
         res.status(500).json({ error: "Internal Server Error" });
     }
-}
+};
