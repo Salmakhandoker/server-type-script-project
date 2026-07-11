@@ -27,6 +27,7 @@ app.use("/api/properties", propertyRouter);
 app.get("/api/health", (req, res) => {
     res.json({ status: "healthy", timestamp: new Date() });
 });
-app.listen(port, () => {
-    console.log(`Server is running on port ${port}`);
-});
+// app.listen(port, () => {
+//     console.log(`Server is running on port ${port}`);
+// });
+export default app;

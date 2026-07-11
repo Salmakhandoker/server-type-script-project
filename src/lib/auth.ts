@@ -11,7 +11,19 @@ export const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
   },
+  trustedOrigins: [
+    "http://localhost:3000",
+    "http://localhost:5173",
+    "https://client-side-ochre.vercel.app",
+    "https://ts-client-side.vercel.app",
+  ],
   advanced: {
     trustedProxyHeaders: true,
+    useSecureCookies: true,
+    defaultCookieAttributes: {
+      sameSite: "none",
+      secure: true,
+      httpOnly: true,
+    },
   },
 });
